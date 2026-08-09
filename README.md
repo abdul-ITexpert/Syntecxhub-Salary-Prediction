@@ -4,6 +4,16 @@ A machine learning project that predicts an individual's salary based on demogra
 
 The project compares multiple regression algorithms, evaluates their performance using R², MAE, MSE, RMSE, and 5-fold cross-validation, and deploys the selected Linear Regression model using Streamlit.
 
+## 🎥 Demo Video
+
+[▶ Watch the Demo](https://github.com/user-attachments/assets/cd914c23-d449-4162-ab41-e5be83e2ad93)
+
+## 🌐 Live Demo
+
+🔗 **Try the Application Here:**
+
+https://syntecxapp-salary-prediction.streamlit.app/
+
 ## 🚀 Project Overview
 
 Salary prediction is a regression problem where the goal is to estimate an individual's salary based on available personal and professional information.
